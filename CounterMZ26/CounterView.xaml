@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CounterMZ26.CounterView">
+
+    <Frame Margin="5" Padding="10" BorderColor="Gray" CornerRadius="10">
+        <VerticalStackLayout Spacing="10">
+            <Label x:Name="CounterName" FontAttributes="Bold" FontSize="18" />
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Button Text="−" Clicked="OnMinusClicked" />
+                <Label x:Name="CounterValue" FontSize="20" VerticalOptions="Center" />
+                <Button Text="+" Clicked="OnPlusClicked" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </Frame>
+
+</ContentView>
